@@ -294,7 +294,7 @@ Ready to download millions of domain records?
 ### Support
 - **Email**: bulk@whoisextractor.in
 - **Phone**: +91-11-1234-5678
-- **Documentation**: [Bulk API Docs](https://www.whoisextractor.in/api/docs)
+- **Documentation**: [Bulk API Docs](https://www.whoisextractor.in/api/)
 - **Sample Data**: [Download Sample (1000 records)](https://www.whoisextractor.in/sample/bulk-whois.csv)
 
 ---
